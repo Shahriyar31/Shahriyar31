@@ -354,9 +354,9 @@ $ cat ~/.logs/activity.log
 ```
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Eureka 1.1.1](https://github.com/Shahriyar31/eureka/releases/tag/v1.1.1) in [Shahriyar31/eureka](https://github.com/Shahriyar31/eureka)
-2. 🚀 Published release [Eureka 1.1.0](https://github.com/Shahriyar31/eureka/releases/tag/v1.1.0) in [Shahriyar31/eureka](https://github.com/Shahriyar31/eureka)
-3. 🚀 Published release [Eureka 1.0.0](https://github.com/Shahriyar31/eureka/releases/tag/v1.0.0) in [Shahriyar31/eureka](https://github.com/Shahriyar31/eureka)
+1. 💪 Opened PR [#2](https://github.com/Shahriyar31/mizan-site/pull/2) in [Shahriyar31/mizan-site](https://github.com/Shahriyar31/mizan-site)
+2. 💪 Opened PR [#2](https://github.com/Shahriyar31/mizan/pull/2) in [Shahriyar31/mizan](https://github.com/Shahriyar31/mizan)
+3. 🎉 Merged PR [#1](https://github.com/Shahriyar31/mizan-site/pull/1) in [Shahriyar31/mizan-site](https://github.com/Shahriyar31/mizan-site)
 <!--END_SECTION:activity-->
 
 <p align="center">
